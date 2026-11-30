@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-11-29T12:58:56.037601+07:00",
-  "total": 490,
+  "crawled_at": "2026-11-30T13:39:10.046978+07:00",
+  "total": 492,
   "articles": [
     {
       "source": "Tin tuc",
@@ -3921,6 +3921,22 @@
       "created": "28/11/2026 09:04",
       "created_ts": 1795831473.0,
       "summary": "Với nghiên cứu về việc phát hiện hiện tượng ảo giác AI trong tiếng Việt, Trần Hữu Nhân &#8211; K18, chuyên ngành Trí tuệ nhân tạo, Trường Đại học FPT cơ sở Cần Thơ xuất sắc giành giải Best Paper Award tại hội thảo quốc tế EAI FISAT 2026. Nghiên cứu của Nhân là 1 [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Bán kết FPT Tích Tịch Tình Tang 2026: Gần 200 sinh viên FPTU kể chuyện văn hoá qua nhạc cụ dân tộc",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/ban-ket-fpt-tich-tich-tinh-tang-2026-gan-200-sinh-vien-fptu-ke-chuyen-van-hoa-qua-nhac-cu-dan-toc/",
+      "created": "30/11/2026 12:07",
+      "created_ts": 1796015259.0,
+      "summary": "129 tiết mục của học sinh, sinh viên trên cả nước đã góp mặt tại vòng Bán kết cuộc thi FPT Tích Tịch Tình Tang 2026, tạo nên những màn trình diễn đa dạng với nhạc cụ truyền thống. Trong đó, có sự góp mặt của 182 sinh viên Trường Đại học FPT thuộc các [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Hành trình từ bàn phím bìa các-tông đến chuyên gia công nghệ tại Singapore của cựu sinh viên Trường Đại học FPT",
+      "link": "https://daihoc.fpt.edu.vn/tin-noi-bat-muc-tin-tuc/hanh-trinh-tu-ban-phim-bia-cac-tong-den-chuyen-gia-cong-nghe-tai-singapore-cua-cuu-sinh-vien-truong-dai-hoc-fpt/",
+      "created": "30/11/2026 09:05",
+      "created_ts": 1796004335.0,
+      "summary": "Từng cắt bìa các-tông làm bàn phím giả để luyện gõ code vì không có máy tính, Đỗ Minh Hải &#8211; Cựu sinh viên khóa 5, chuyên ngành Kỹ thuật phần mềm, Trường Đại học FPT, đã đi một hành trình dài từ cậu học trò say mê lập trình đến vị trí Technical Leader [&#8230;]"
     }
   ]
 }
