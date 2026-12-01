@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-11-30T13:39:10.046978+07:00",
-  "total": 492,
+  "crawled_at": "2026-12-01T21:43:19.946854+07:00",
+  "total": 495,
   "articles": [
     {
       "source": "Tin tuc",
@@ -3937,6 +3937,30 @@
       "created": "30/11/2026 09:05",
       "created_ts": 1796004335.0,
       "summary": "Từng cắt bìa các-tông làm bàn phím giả để luyện gõ code vì không có máy tính, Đỗ Minh Hải &#8211; Cựu sinh viên khóa 5, chuyên ngành Kỹ thuật phần mềm, Trường Đại học FPT, đã đi một hành trình dài từ cậu học trò say mê lập trình đến vị trí Technical Leader [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Ngành Thiết kế đồ hoạ ra trường làm gì? Tổng hợp việc làm tiềm năng",
+      "link": "https://daihoc.fpt.edu.vn/huong-nghiep/nganh-thiet-ke-do-hoa-ra-truong-lam-gi/",
+      "created": "01/12/2026 08:42",
+      "created_ts": 1796089370.0,
+      "summary": "Ngành Thiết kế đồ họa ra trường làm gì? Sinh viên tốt nghiệp có thể đảm nhận nhiều vị trí như Graphic Designer, UI/UX Designer, Thiết kế đồ họa game, Illustrator hoặc làm việc tự do (freelancer). Tùy chuyên môn, kinh nghiệm và môi trường làm việc, mức thu nhập cũng có sự khác biệt. [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Ngành Thiết kế mỹ thuật số là gì? Chương trình học, cơ hội nghề nghiệp",
+      "link": "https://daihoc.fpt.edu.vn/huong-nghiep/nganh-thiet-ke-my-thuat-so-la-gi/",
+      "created": "01/12/2026 08:41",
+      "created_ts": 1796089318.0,
+      "summary": "Ngành Thiết kế mỹ thuật số đang nhận được sự quan tâm trong nhóm ngành sáng tạo nhờ sự kết hợp giữa tư duy thẩm mỹ và công nghệ số. Bài viết dưới đây giúp giải đáp ngành Thiết kế mỹ thuật số là gì, chương trình đào tạo gồm những gì và cơ hội [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Bộ môn Toán Trường Đại học FPT nhận Sao Lao động hạng Ba của Tập đoàn FPT",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/bo-mon-toan-truong-dai-hoc-fpt-nhan-sao-lao-dong-hang-ba-cua-tap-doan-fpt/",
+      "created": "30/11/2026 17:01",
+      "created_ts": 1796032875.0,
+      "summary": "Tập thể giảng viên Bộ môn Toán, Trường Đại học FPT vừa vinh dự nhận Sao Lao động hạng Ba với thành tích giành 4 trong tổng số 10 giải Nhất tại Giải thưởng công trình Toán học xuất sắc năm 2026. Hoạt động khen thưởng kịp thời tiếp tục khẳng định sự quan tâm [&#8230;]"
     }
   ]
 }
