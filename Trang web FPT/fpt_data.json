@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-08T17:03:37.812957+07:00",
-  "total": 502,
+  "crawled_at": "2026-12-09T17:01:19.715149+07:00",
+  "total": 503,
   "articles": [
     {
       "source": "Tin tuc",
@@ -4017,6 +4017,14 @@
       "created": "03/12/2026 09:29",
       "created_ts": 1796264991.0,
       "summary": "FPTU Basketball Club đã giành quyền vào Bán kết Giải Bóng rổ Thanh niên Sinh viên Việt Nam 2026 sau khi kết thúc vòng League ở vị trí thứ 3 khu vực miền Bắc. Với 7 chiến thắng trong 9 trận đấu tại vòng này, đội bóng Trường Đại học FPT Hà Nội chính thức [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Sinh viên FPTU mang bài toán thực tế đến hội nghị quốc tế và các cuộc thi AI, khởi nghiệp",
+      "link": "https://daihoc.fpt.edu.vn/hoat-dong-nha-truong/sinh-vien-fptu-mang-bai-toan-thuc-te-den-hoi-nghi-quoc-te-va-cac-cuoc-thi-ai-khoi-nghiep/",
+      "created": "09/12/2026 11:45",
+      "created_ts": 1796791512.0,
+      "summary": "Từ công bố nghiên cứu tại hội nghị khoa học quốc tế, nhận học bổng thạc sĩ đến phát triển sản phẩm trí tuệ nhân tạo (AI) hay thử sức với các dự án khởi nghiệp, sinh viên Trường Đại học FPT đang dùng kiến thức đã học để giải những bài toán có thật.  [&#8230;]"
     }
   ]
 }
