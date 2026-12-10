@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-09T17:01:19.715149+07:00",
-  "total": 503,
+  "crawled_at": "2026-12-10T20:22:27.420121+07:00",
+  "total": 504,
   "articles": [
     {
       "source": "Tin tuc",
@@ -4025,6 +4025,14 @@
       "created": "09/12/2026 11:45",
       "created_ts": 1796791512.0,
       "summary": "Từ công bố nghiên cứu tại hội nghị khoa học quốc tế, nhận học bổng thạc sĩ đến phát triển sản phẩm trí tuệ nhân tạo (AI) hay thử sức với các dự án khởi nghiệp, sinh viên Trường Đại học FPT đang dùng kiến thức đã học để giải những bài toán có thật.  [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Sinh viên FPTU cùng PTIT, ĐHQG TP.HCM, Học viện Kỹ thuật quân sự giành giải cao tại Olympic Trí tuệ nhân tạo Sinh viên Việt Nam 2026",
+      "link": "https://daihoc.fpt.edu.vn/hoat-dong-nha-truong/sinh-vien-fptu-cung-ptit-dhqg-tp-hcm-hoc-vien-ky-thuat-quan-su-gianh-giai-cao-tai-olympic-tri-tue-nhan-tao-sinh-vien-viet-nam-2026/",
+      "created": "10/12/2026 20:22",
+      "created_ts": 1796908932.0,
+      "summary": "Ba đội tuyển Trường Đại học FPT đã xuất sắc giành 1 giải Nhì và 2 giải Ba tại Vòng chung kết cuộc thi thi Olympic Trí tuệ nhân tạo Sinh viên Việt Nam lần thứ 2 (OlpAI’26), diễn ra ngày 8-9/12 tại Đà Nẵng. Tại Lễ tổng kết và trao giải cuộc thi Olympic [&#8230;]"
     }
   ]
 }
