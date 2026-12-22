@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-21T11:21:38.251301+07:00",
-  "total": 515,
+  "crawled_at": "2026-12-22T12:48:03.116699+07:00",
+  "total": 517,
   "articles": [
     {
       "source": "Tin tuc",
@@ -4121,6 +4121,22 @@
       "created": "17/12/2026 17:23",
       "created_ts": 1797503025.0,
       "summary": "Tham gia giải quyết các bài toán công nghệ lõi của địa phương, mở rộng đầu tư giáo dục và xem xét áp dụng điểm ưu tiên khu vực khi xét cấp học bổng STEM là ba đề xuất của Trường Đại học FPT tại buổi làm việc giữa lãnh đạo Bộ Giáo dục và [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Câu chuyện phía sau người thầy và cũng là cựu sinh viên khởi nghiệp tại FPTU và tấm vé đại diện Việt Nam tham dự Startup World Cup 2027",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/cau-chuyen-phia-sau-nguoi-thay-va-cung-la-cuu-sinh-vien-khoi-nghiep-tai-fptu-va-tam-ve-dai-dien-viet-nam-tham-du-startup-world-cup-2027/",
+      "created": "22/12/2026 11:41",
+      "created_ts": 1797914516.0,
+      "summary": "Không chỉ là giảng viên Khoa An toàn thông tin tại Trường Đại học FPT, thầy Dương Xuân Hòa còn là cựu sinh viên K11 của trường và là nhà đồng sáng lập kiêm Giám đốc Công nghệ của Loudio &#8211; startup vừa xuất sắc giành ngôi Quán quân Cuộc thi Tìm kiếm tài năng [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Trương Lợi Vĩ: Từ cậu học sinh ít nổi bật đến 10 công bố quốc tế, nhận hơn 330 triệu đồng và tấm vé nhân tài vào Vingroup",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/truong-loi-vi-tu-cau-hoc-sinh-it-noi-bat-den-10-cong-bo-quoc-te-nhan-hon-330-trieu-dong-va-tam-ve-nhan-tai-vao-vingroup/",
+      "created": "21/12/2026 16:31",
+      "created_ts": 1797845465.0,
+      "summary": "Vừa tốt nghiệp Trường Đại học FPT, Trương Lợi Vĩ (cựu sinh viên K18 chuyên ngành Trí tuệ nhân tạo) trúng tuyển vào Chương trình Đào tạo Nhân tài AI Thực chiến của Vingroup &#8211; VinUni. Trước đó, nam sinh sở hữu 10 công bố khoa học quốc tế, nhận hơn 330 triệu đồng tiền [&#8230;]"
     }
   ]
 }
