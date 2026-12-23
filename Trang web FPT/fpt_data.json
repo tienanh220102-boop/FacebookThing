@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-22T12:48:03.116699+07:00",
-  "total": 517,
+  "crawled_at": "2026-12-23T12:01:13.890905+07:00",
+  "total": 518,
   "articles": [
     {
       "source": "Tin tuc",
@@ -4137,6 +4137,14 @@
       "created": "21/12/2026 16:31",
       "created_ts": 1797845465.0,
       "summary": "Vừa tốt nghiệp Trường Đại học FPT, Trương Lợi Vĩ (cựu sinh viên K18 chuyên ngành Trí tuệ nhân tạo) trúng tuyển vào Chương trình Đào tạo Nhân tài AI Thực chiến của Vingroup &#8211; VinUni. Trước đó, nam sinh sở hữu 10 công bố khoa học quốc tế, nhận hơn 330 triệu đồng tiền [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Trường Đại học FPT đón đoàn ĐH Thanh Hoa, kết nối MB Bank và công ty Mitsuya (Nhật Bản) mang đến sinh viên nhiều cơ hội học tập, nghiên cứu và việc làm",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/truong-dai-hoc-fpt-don-doan-dh-thanh-hoa-ket-noi-mb-bank-va-cong-ty-mitsuya-nhat-ban-mang-den-sinh-vien-nhieu-co-hoi-hoc-tap-nghien-cuu-va-viec-lam/",
+      "created": "22/12/2026 14:08",
+      "created_ts": 1797923331.0,
+      "summary": "Thông qua các hoạt động kết nối với Đại học Thanh Hoa (Trung Quốc), Công ty Mitsuya (Nhật Bản) và Ngân hàng TMCP Quân đội (MB Bank), sinh viên Trường Đại học FPT có thêm nhiều cơ hội tiếp cận môi trường học thuật quốc tế và thị trường lao động trong các lĩnh vực [&#8230;]"
     }
   ]
 }
