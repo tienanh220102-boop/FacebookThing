@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-29T13:11:17.713083+07:00",
-  "total": 521,
+  "crawled_at": "2026-12-30T12:17:21.165866+07:00",
+  "total": 522,
   "articles": [
     {
       "source": "Tin tuc",
@@ -4169,6 +4169,14 @@
       "created": "28/12/2026 11:03",
       "created_ts": 1798430612.0,
       "summary": "Trong khuôn khổ Tuần lễ Khoa học công nghệ, Đổi mới sáng tạo và Chuyển đổi số thành phố Cần Thơ năm 2026 (CASTID 2026) với chủ đề “Khát vọng Tây Đô”, Trường Đại học FPT cơ sở Cần Thơ đã ghi dấu ấn nổi bật với chuỗi hoạt động triển lãm công nghệ, kết [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Nhóm sinh viên năm 2 Trường Đại học FPT thiết kế chip AI chống ngập, lọt Top 5 cuộc thi vi mạch toàn quốc",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/nhom-sinh-vien-nam-2-truong-dai-hoc-fpt-thiet-ke-chip-ai-chong-ngap-lot-top-5-cuoc-thi-vi-mach-toan-quoc/",
+      "created": "29/12/2026 08:46",
+      "created_ts": 1798508793.0,
+      "summary": "Thay vì đợi đến năm cuối hay khi ra trường mới bắt đầu làm dự án thật, bốn sinh viên năm 2 Trường Đại học FPT đã tự tay thiết kế “bộ não” AI thu nhỏ trên tiến trình 32nm để giải bài toán ngập lụt đô thị. Vượt qua hơn 100 đội thi trên [&#8230;]"
     }
   ]
 }
