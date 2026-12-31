@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-30T12:17:21.165866+07:00",
-  "total": 522,
+  "crawled_at": "2026-12-31T12:19:38.618134+07:00",
+  "total": 524,
   "articles": [
     {
       "source": "Tin tuc",
@@ -4177,6 +4177,22 @@
       "created": "29/12/2026 08:46",
       "created_ts": 1798508793.0,
       "summary": "Thay vì đợi đến năm cuối hay khi ra trường mới bắt đầu làm dự án thật, bốn sinh viên năm 2 Trường Đại học FPT đã tự tay thiết kế “bộ não” AI thu nhỏ trên tiến trình 32nm để giải bài toán ngập lụt đô thị. Vượt qua hơn 100 đội thi trên [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Sinh viên Trường Đại học FPT đưa nền tảng sách số ra thị trường sau học phần khởi nghiệp",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/sinh-vien-truong-dai-hoc-fpt-dua-nen-tang-sach-so-ra-thi-truong-sau-hoc-phan-khoi-nghiep/",
+      "created": "31/12/2026 10:00",
+      "created_ts": 1798686034.0,
+      "summary": "Từ khoảng trống kết nối giữa độc giả, nhà xuất bản và người sáng tạo nội dung trong nước, 6 sinh viên Trường Đại học FPT đã xây dựng nền tảng sách số Wrook với gần 40 đầu sách bản quyền, nhận khoản kinh phí hỗ trợ khởi nghiệp 50 triệu đồng từ nhà trường [&#8230;]"
+    },
+    {
+      "source": "Tin tuc",
+      "title": "Làm đồ án như một startup: 5 sinh viên Trường Đại học FPT xây dựng nền tảng AI “bộ nhớ số” giải bài toán dữ liệu cho Tập đoàn Tasco",
+      "link": "https://daihoc.fpt.edu.vn/tin-tuc/lam-do-an-nhu-mot-startup-5-sinh-vien-truong-dai-hoc-fpt-xay-dung-nen-tang-ai-bo-nho-so-giai-bai-toan-du-lieu-cho-tap-doan-tasco/",
+      "created": "30/12/2026 13:43",
+      "created_ts": 1798612998.0,
+      "summary": "Trong 6 tháng thực hiện đồ án tốt nghiệp, 5 sinh viên K18 chuyên ngành Kỹ thuật phần mềm Trường Đại học FPT đã xây dựng MemoryOS, nền tảng AI quản trị tri thức nội bộ, và đưa vào thử nghiệm trên hạ tầng thực tế của Tập đoàn Tasco dưới sự hướng dẫn sát [&#8230;]"
     }
   ]
 }
